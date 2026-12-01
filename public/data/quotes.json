@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:57:06+05:30",
+  "generated_at": "2026-12-01T08:18:57+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -52,33 +52,27 @@
         "name": "06.57 GS 2033 17 AUG",
         "maturity": "2033-07-01",
         "yield": 7.2895
-      },
-      {
-        "type": "overnight",
-        "name": "TREP overnight (CCIL)",
-        "maturity": "2026-12-01",
-        "yield": 5.64
       }
     ]
   },
   "reference": {
     "source": "NSDL",
-    "as_of": "2026-11-19",
+    "as_of": "2026-12-01",
     "sources": {
-      "debt": "https://nsdl.com/nsdl/2026-11/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_17.11.2026_0.xls",
-      "cp": "https://nsdl.com/nsdl/2026-11/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_17-11-2026.xls",
-      "cd": "https://nsdl.com/nsdl/2026-11/Cd%20%28Including%20Redeemed%29%20-13.11.2026.xlsx"
+      "debt": "https://nsdl.com/nsdl/2026-11/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_27.11.2026.xls",
+      "cp": "https://nsdl.com/nsdl/2026-11/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_27-11-2026.xls",
+      "cd": "https://nsdl.com/nsdl/2026-11/Cd%20%28Including%20Redeemed%29%20-20.11.2026.xlsx"
     },
     "counts": {
-      "bond": 27785,
-      "cp": 1994,
-      "cd": 404
+      "bond": 27816,
+      "cp": 1976,
+      "cd": 395
     },
-    "securities_count": 198,
+    "securities_count": 196,
     "matched": {
-      "confirmed": 883,
+      "confirmed": 872,
       "shortlisted": 42,
-      "rated": 930
+      "rated": 919
     }
   },
   "securities": {
@@ -263,7 +257,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.65,
       "maturity": "2027-11-05",
-      "rating": "AAA",
+      "rating": "AA+",
       "type": "bond"
     },
     "INE377Y07698": {
@@ -794,14 +788,6 @@
       "rating": "AAA",
       "type": "bond"
     },
-    "INE053F08338": {
-      "name": "7.68% UNSECURED RATED LISTED REDEEMABLE NON CONVERTIBLE BOND IN NATURE OF DEBENTURES SERIES 173 DATE OF MATURI",
-      "issuer": "INDIAN RAILWAY FINANCE CORPORATION LIMITED",
-      "coupon": 7.68,
-      "maturity": "2026-11-24",
-      "rating": "AAA",
-      "type": "bond"
-    },
     "INE660A07RT4": {
       "name": "8.12% SECURED RATED LISTED REDEEMABLE NON-CONVERTIBLE DEBENTURES SERIES Y2 DATE OF MATURITY 21/06/2027.",
       "issuer": "SUNDARAM FINANCE LIMITED",
@@ -1308,14 +1294,6 @@
       "rating": "AAA",
       "type": "bond"
     },
-    "INE115A07PN6": {
-      "name": "6.40% SECURED RATED LISTED REDEEMABLE NON CONVERTIBLE DEBENTURES.LETTER OF ALLOTMENT.TRANCHE 417 OPTION  I. DA",
-      "issuer": "LIC HOUSING FINANCE LTD",
-      "coupon": 6.4,
-      "maturity": "2026-11-30",
-      "rating": "AAA",
-      "type": "bond"
-    },
     "INE248U07FU9": {
       "name": "9.40% SECURED RATED LISTED REDEEMABLE NON CONVERTIBLE DEBENTURE DATE OF MATURITY 04/03/2027",
       "issuer": "360 ONE PRIME LIMITED",
@@ -1593,7 +1571,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.9,
       "maturity": "2031-11-05",
-      "rating": "AAA",
+      "rating": "AA+",
       "type": "bond"
     },
     "INE020B08DA7": {
@@ -4865,7 +4843,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q129",
@@ -10905,7 +10883,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.8,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q372",
@@ -12260,7 +12238,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.26 11:12:31",
       "confidence": 0.75,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q426",
@@ -17151,9 +17129,7 @@
       "quote_date": "2026-10-06",
       "flags": [],
       "raw": "7.68% IRFC B & D 24-11-2026 173 - 6.15 offer - 25 crs 12:13:22",
-      "confidence": 0.6,
-      "isin": "INE053F08338",
-      "rating": "AAA"
+      "confidence": 0.6
     },
     {
       "id": "q619",
@@ -17332,9 +17308,7 @@
       "quote_date": "2026-10-06",
       "flags": [],
       "raw": "7.68% IRFC B & D 24-11-2026 173 - 6.15 offer - 25 crs 12:17:59",
-      "confidence": 0.6,
-      "isin": "INE053F08338",
-      "rating": "AAA"
+      "confidence": 0.6
     },
     {
       "id": "q626",
@@ -19115,7 +19089,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q696",
@@ -19453,7 +19427,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q709",
@@ -21165,9 +21139,7 @@
       "flags": [],
       "raw": "7.68% IRFC B & D 24-11-2026 173 - 6.20 offer - 25 crs  holding 35 bid 13:06:21",
       "confidence": 0.6,
-      "handle_fixed": true,
-      "isin": "INE053F08338",
-      "rating": "AAA"
+      "handle_fixed": true
     },
     {
       "id": "q775",
@@ -21319,9 +21291,7 @@
       "quote_date": "2026-10-06",
       "flags": [],
       "raw": "7.68% IRFC 24-11-2026 173 - 6.20 offer - 25 crs    passing 6.35 bid 13:07:27",
-      "confidence": 0.6,
-      "isin": "INE053F08338",
-      "rating": "AAA"
+      "confidence": 0.6
     },
     {
       "id": "q781",
@@ -47050,9 +47020,7 @@
       "quote_date": "2026-10-05",
       "flags": [],
       "raw": "Indian Railway Finance Corporation Ltd. 7.68% 24NOV26 NCD 25cr offer @ 5.95%",
-      "confidence": 0.7,
-      "isin": "INE053F08338",
-      "rating": "AAA"
+      "confidence": 0.7
     },
     {
       "id": "q1822",
@@ -48963,9 +48931,7 @@
         "cbc"
       ],
       "raw": "6.40% LIC Hsg 30/11/26.. 20/25.. 80/50crs, cbc",
-      "confidence": 0.55,
-      "isin": "INE115A07PN6",
-      "rating": "AAA"
+      "confidence": 0.55
     },
     {
       "id": "q1899",
@@ -48990,9 +48956,7 @@
         "cbc"
       ],
       "raw": "6.40% LIC Hsg 30/11/26.. 20/25.. 80/50crs, cbc",
-      "confidence": 0.55,
-      "isin": "INE115A07PN6",
-      "rating": "AAA"
+      "confidence": 0.55
     },
     {
       "id": "q1900",
@@ -49696,9 +49660,7 @@
         "cbc"
       ],
       "raw": "6.40% LIC Hsg 30/11/26.. 20/25.. 80/50crs, cbc",
-      "confidence": 0.55,
-      "isin": "INE115A07PN6",
-      "rating": "AAA"
+      "confidence": 0.55
     },
     {
       "id": "q1928",
@@ -49721,9 +49683,7 @@
       "quote_date": "2026-10-05",
       "flags": [],
       "raw": "6.40% LIC Hsg 30/11/26.. 20/25.. 80/50crs SP",
-      "confidence": 0.55,
-      "isin": "INE115A07PN6",
-      "rating": "AAA"
+      "confidence": 0.55
     },
     {
       "id": "q1929",
@@ -50127,9 +50087,7 @@
       "quote_date": "2026-10-05",
       "flags": [],
       "raw": "6.40 LIC NOV 2026 20 crs 30 bid",
-      "confidence": 0.6,
-      "isin": "INE115A07PN6",
-      "rating": "AAA"
+      "confidence": 0.6
     },
     {
       "id": "q1945",
@@ -61280,7 +61238,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 25crs SP",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2397",
@@ -61330,7 +61288,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 25crs SP",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2399",
@@ -61578,7 +61536,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 5/25crs SP 13:09:53",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2409",
@@ -61678,7 +61636,7 @@
       "raw": "8.65% Bharti Telecom (MD 05/11/2027) 8.10offer 50crs",
       "confidence": 0.6,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2413",
@@ -63408,9 +63366,7 @@
         "cbc"
       ],
       "raw": "6.40% LIC hsg 30/11/26.. 20/25.. T+0, cbc 13:42:11",
-      "confidence": 0.5,
-      "isin": "INE115A07PN6",
-      "rating": "AAA"
+      "confidence": 0.5
     },
     {
       "id": "q2483",
