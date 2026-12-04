@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:38:38+05:30",
+  "generated_at": "2026-12-04T09:08:30+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -21,58 +21,34 @@
   "quote_count": 4447,
   "model": "anthropic.claude-sonnet-5",
   "govt_benchmark": {
-    "as_of": "2026-12-02 16:59:56",
+    "as_of": "2026-12-04 09:05:14",
     "points": [
       {
         "type": "gsec",
         "name": "06.94 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.3107
-      },
-      {
-        "type": "tbill",
-        "name": "091 DTB 04032027",
-        "maturity": "2027-03-04",
-        "yield": 6.1023
-      },
-      {
-        "type": "tbill",
-        "name": "364 DTB 02122027",
-        "maturity": "2027-12-02",
-        "yield": 6.7
+        "yield": 7.3195
       },
       {
         "type": "gsec",
         "name": "07.06 GS 2041",
         "maturity": "2041-07-01",
-        "yield": 7.5035
-      },
-      {
-        "type": "tbill",
-        "name": "182 DTB 11032027",
-        "maturity": "2027-03-11",
-        "yield": 5.95
-      },
-      {
-        "type": "overnight",
-        "name": "TREP overnight (CCIL)",
-        "maturity": "2026-12-04",
-        "yield": 5.48
+        "yield": 7.5043
       }
     ]
   },
   "reference": {
     "source": "NSDL",
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-04",
     "sources": {
-      "debt": "https://nsdl.com/nsdl/2026-11/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_27.11.2026.xls",
-      "cp": "https://nsdl.com/nsdl/2026-11/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_27-11-2026.xls",
-      "cd": "https://nsdl.com/nsdl/2026-11/Cd%20%28Including%20Redeemed%29%20-20.11.2026.xlsx"
+      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_02.12.2026.xls",
+      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_02-12-2026.xls",
+      "cd": "https://nsdl.com/nsdl/2026-12/Cd%20%28Including%20Redeemed%29%20-27.11.2026.xlsx"
     },
     "counts": {
-      "bond": 27816,
-      "cp": 1976,
-      "cd": 395
+      "bond": 27838,
+      "cp": 1988,
+      "cd": 406
     },
     "securities_count": 196,
     "matched": {
@@ -1577,7 +1553,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.9,
       "maturity": "2031-11-05",
-      "rating": "AA+",
+      "rating": "AAA",
       "type": "bond"
     },
     "INE020B08DA7": {
@@ -61244,7 +61220,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 25crs SP",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2397",
@@ -61294,7 +61270,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 25crs SP",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2399",
@@ -61542,7 +61518,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 5/25crs SP 13:09:53",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2409",
