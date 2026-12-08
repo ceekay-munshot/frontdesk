@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:43:53+05:30",
+  "generated_at": "2026-12-08T07:29:46+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -56,7 +56,7 @@
       {
         "type": "overnight",
         "name": "TREP overnight (CCIL)",
-        "maturity": "2026-12-08",
+        "maturity": "2026-12-09",
         "yield": 5.97
       }
     ]
