@@ -24,7 +24,7 @@
 
 /** OPENAI_BASE_URL points at an OpenAI-compatible endpoint (proxy / test stub). */
 const OPENAI_URL = `${(process.env.OPENAI_BASE_URL || "https://api.openai.com/v1").replace(/\/$/, "")}/chat/completions`;
-const FIRECRAWL_URL = "https://api.firecrawl.dev/v1/scrape";
+const FIRECRAWL_URL = "https://api.firecrawl.dev/v2/scrape";
 
 /* ============================================================================
    Provider selection.
@@ -539,6 +539,8 @@ export async function firecrawlScrape(url) {
         formats: ["markdown"],
         onlyMainContent: true,
         timeout: 60000,
+        // Always fetch fresh (v1's default; v2 defaults to a 2-day cache).
+        maxAge: 0,
       }),
     });
     if (!res.ok) {
