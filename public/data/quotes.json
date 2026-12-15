@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:32:27+05:30",
+  "generated_at": "2026-12-16T03:46:58+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -21,58 +21,64 @@
   "quote_count": 4447,
   "model": "anthropic.claude-sonnet-5",
   "govt_benchmark": {
-    "as_of": "2026-12-14 16:59:59",
+    "as_of": "2026-12-15 16:59:59",
     "points": [
-      {
-        "type": "gsec",
-        "name": "06.94 GS 2036",
-        "maturity": "2036-07-01",
-        "yield": 7.205
-      },
       {
         "type": "gsec",
         "name": "07.21 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.1787
+        "yield": 7.178
+      },
+      {
+        "type": "gsec",
+        "name": "06.94 GS 2036",
+        "maturity": "2036-07-01",
+        "yield": 7.1934
       },
       {
         "type": "gsec",
         "name": "07.06 GS 2041",
         "maturity": "2041-07-01",
-        "yield": 7.3611
+        "yield": 7.3589
       },
       {
         "type": "gsec",
         "name": "07.10 GS 2029",
         "maturity": "2029-07-01",
-        "yield": 6.9434
+        "yield": 6.9
+      },
+      {
+        "type": "gsec",
+        "name": "06.53 GS 2031",
+        "maturity": "2031-07-01",
+        "yield": 7.0671
       },
       {
         "type": "overnight",
         "name": "TREP overnight (CCIL)",
-        "maturity": "2026-12-15",
-        "yield": 5.75
+        "maturity": "2026-12-16",
+        "yield": 6.08
       }
     ]
   },
   "reference": {
     "source": "NSDL",
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-16",
     "sources": {
-      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_08.12.2026.xls",
-      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_08-12-2026.xls",
-      "cd": "https://nsdl.com/nsdl/2026-12/Cd%20%28Including%20Redeemed%29%20-04.12.2026.xlsx"
+      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_14.12.2026.xls",
+      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_14-12-2026.xls",
+      "cd": "https://nsdl.com/nsdl/2026-12/Cd%20%28Including%20Redeemed%29%20-11.12.2026.xlsx"
     },
     "counts": {
-      "bond": 27915,
-      "cp": 1974,
-      "cd": 403
+      "bond": 27959,
+      "cp": 1896,
+      "cd": 47
     },
-    "securities_count": 194,
+    "securities_count": 192,
     "matched": {
-      "confirmed": 862,
+      "confirmed": 859,
       "shortlisted": 42,
-      "rated": 909
+      "rated": 906
     }
   },
   "securities": {
@@ -249,7 +255,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.65,
       "maturity": "2027-11-05",
-      "rating": "AAA",
+      "rating": "AA+",
       "type": "bond"
     },
     "INE377Y07698": {
@@ -337,7 +343,7 @@
       "issuer": "TATA STEEL LIMITED",
       "coupon": 7.65,
       "maturity": "2030-02-21",
-      "rating": "AA+",
+      "rating": "AAA",
       "type": "bond"
     },
     "INE033L07ID4": {
@@ -1390,14 +1396,6 @@
       "rating": "AAA",
       "type": "bond"
     },
-    "INE660A07RU2": {
-      "name": "7.75% SECURED RATED LISTED REDEEMABLE NON CONVERTIBLE DEBENTURE SERIES Y4 DATE OF MATURITY 11/12/2026",
-      "issuer": "SUNDARAM FINANCE LIMITED",
-      "coupon": 7.75,
-      "maturity": "2026-12-11",
-      "rating": "AAA",
-      "type": "bond"
-    },
     "INE756I07FQ4": {
       "name": "8.2301% SECURED RATED LISTED REDEEMABLE NON CONVERTIBLE DEBENTURE SERIES 2026 A/1(FX)/246 DATE OF MATURITY 05/",
       "issuer": "HDB FINANCIAL SERVICES LIMITED",
@@ -1539,14 +1537,6 @@
       "issuer": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA",
       "coupon": 7.04,
       "maturity": "2029-02-09",
-      "rating": "AAA",
-      "type": "bond"
-    },
-    "INE0CCU07090": {
-      "name": "8.03% SECURED RATED LISTED REDEEMABLE NON CONVERTIBLE DEBENTURE. SERIES NCD7 DATE OF MATURITY 10/12/2026.",
-      "issuer": "MINDSPACE BUSINESS PARKS REIT",
-      "coupon": 8.03,
-      "maturity": "2026-12-10",
       "rating": "AAA",
       "type": "bond"
     },
@@ -4825,7 +4815,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q129",
@@ -6126,7 +6116,7 @@
       "raw": "7.65% TATA STEEL LIMITED 21 FEB 2030 8.00 offer 10cr needbid",
       "confidence": 0.75,
       "isin": "INE081A08355",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q181",
@@ -6202,7 +6192,7 @@
       "raw": "7.65% TATA STEEL LIMITED 21 FEB 2030 8.00 offer 10cr needbid",
       "confidence": 0.75,
       "isin": "INE081A08355",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q184",
@@ -10865,7 +10855,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.8,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q372",
@@ -12220,7 +12210,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.26 11:12:31",
       "confidence": 0.75,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q426",
@@ -19065,7 +19055,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q696",
@@ -19403,7 +19393,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q709",
@@ -54667,9 +54657,7 @@
       "quote_date": "2026-10-05",
       "flags": [],
       "raw": "75",
-      "confidence": 0.4,
-      "isin": "INE660A07RU2",
-      "rating": "AAA"
+      "confidence": 0.4
     },
     {
       "id": "q2133",
@@ -55703,7 +55691,7 @@
       "raw": "7.65 TATA STEEL 21st FEb 2030 8.00 offer 10cr  need bid",
       "confidence": 0.6,
       "isin": "INE081A08355",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2175",
@@ -60920,9 +60908,7 @@
       "quote_date": "2026-10-05",
       "flags": [],
       "raw": "8.03% MINDSPACE BUSINESS SR7 10-12-26 - 6.25 offer",
-      "confidence": 0.65,
-      "isin": "INE0CCU07090",
-      "rating": "AAA"
+      "confidence": 0.65
     },
     {
       "id": "q2386",
@@ -61600,7 +61586,7 @@
       "raw": "8.65% Bharti Telecom (MD 05/11/2027) 8.10offer 50crs",
       "confidence": 0.6,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2413",
@@ -66759,9 +66745,7 @@
       "quote_date": "2026-10-05",
       "flags": [],
       "raw": "8.03% MINDSPACE BUSINESS SR7 10-12-26 - 6.35-6.55 my px 16:05:24",
-      "confidence": 0.6,
-      "isin": "INE0CCU07090",
-      "rating": "AAA"
+      "confidence": 0.6
     },
     {
       "id": "q2622",
