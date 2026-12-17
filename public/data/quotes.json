@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:29:24+05:30",
+  "generated_at": "2026-12-17T21:03:55+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -21,43 +21,43 @@
   "quote_count": 4447,
   "model": "anthropic.claude-sonnet-5",
   "govt_benchmark": {
-    "as_of": "2026-12-17 14:26:53",
+    "as_of": "2026-12-17 16:59:58",
     "points": [
-      {
-        "type": "gsec",
-        "name": "07.21 GS 2036",
-        "maturity": "2036-07-01",
-        "yield": 7.197
-      },
       {
         "type": "gsec",
         "name": "06.94 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.2224
+        "yield": 7.2385
+      },
+      {
+        "type": "gsec",
+        "name": "07.21 GS 2036",
+        "maturity": "2036-07-01",
+        "yield": 7.2077
       },
       {
         "type": "gsec",
         "name": "07.06 GS 2041",
         "maturity": "2041-07-01",
-        "yield": 7.3889
+        "yield": 7.3981
       },
       {
         "type": "tbill",
         "name": "364 DTB 09122027",
         "maturity": "2027-12-09",
-        "yield": 6.715
+        "yield": 6.71
       },
       {
         "type": "tbill",
-        "name": "182 DTB 17062027",
-        "maturity": "2027-06-17",
-        "yield": 6.61
+        "name": "182 DTB 10062027",
+        "maturity": "2027-06-10",
+        "yield": 6.59
       },
       {
         "type": "overnight",
         "name": "TREP overnight (CCIL)",
         "maturity": "2026-12-18",
-        "yield": 6.06
+        "yield": 6
       }
     ]
   },
@@ -65,13 +65,13 @@
     "source": "NSDL",
     "as_of": "2026-12-17",
     "sources": {
-      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_15.12.2026.xls",
-      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_15-12-2026.xls",
+      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_16.12.2026.xls",
+      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_16-12-2026.xls",
       "cd": "https://nsdl.com/nsdl/2026-12/Cd%20%28Including%20Redeemed%29%20-11.12.2026.xlsx"
     },
     "counts": {
-      "bond": 27983,
-      "cp": 1904,
+      "bond": 28021,
+      "cp": 1931,
       "cd": 47
     },
     "securities_count": 192,
@@ -255,7 +255,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.65,
       "maturity": "2027-11-05",
-      "rating": "AAA",
+      "rating": "AA+",
       "type": "bond"
     },
     "INE377Y07698": {
@@ -4815,7 +4815,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q129",
@@ -10855,7 +10855,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.8,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q372",
@@ -12210,7 +12210,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.26 11:12:31",
       "confidence": 0.75,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q426",
@@ -19055,7 +19055,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q696",
@@ -19393,7 +19393,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q709",
@@ -61586,7 +61586,7 @@
       "raw": "8.65% Bharti Telecom (MD 05/11/2027) 8.10offer 50crs",
       "confidence": 0.6,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2413",
