@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:25:08+05:30",
+  "generated_at": "2026-12-18T20:57:57+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -21,57 +21,57 @@
   "quote_count": 4447,
   "model": "anthropic.claude-sonnet-5",
   "govt_benchmark": {
-    "as_of": "2026-12-18 14:22:36",
+    "as_of": "2026-12-18 16:59:59",
     "points": [
       {
         "type": "gsec",
         "name": "06.94 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.2416
+        "yield": 7.249
       },
       {
         "type": "gsec",
         "name": "07.21 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.2054
-      },
-      {
-        "type": "gsec",
-        "name": "07.06 GS 2041",
-        "maturity": "2041-07-01",
-        "yield": 7.3949
+        "yield": 7.21
       },
       {
         "type": "gsec",
         "name": "06.53 GS 2031",
         "maturity": "2031-07-01",
-        "yield": 7.1198
+        "yield": 7.1147
       },
       {
         "type": "gsec",
-        "name": "07.26 GS 2033",
-        "maturity": "2033-07-01",
-        "yield": 7.1507
+        "name": "07.71 GS 2066",
+        "maturity": "2066-07-01",
+        "yield": 7.7499
+      },
+      {
+        "type": "gsec",
+        "name": "07.06 GS 2041",
+        "maturity": "2041-07-01",
+        "yield": 7.3848
       },
       {
         "type": "overnight",
         "name": "TREP overnight (CCIL)",
         "maturity": "2026-12-19",
-        "yield": 5.94
+        "yield": 5.92
       }
     ]
   },
   "reference": {
     "source": "NSDL",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "sources": {
-      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_16.12.2026.xls",
-      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_16-12-2026.xls",
+      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_17.12.2026.xls",
+      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_17-12-2026.xls",
       "cd": "https://nsdl.com/nsdl/2026-12/Cd%20%28Including%20Redeemed%29%20-11.12.2026.xlsx"
     },
     "counts": {
-      "bond": 28021,
-      "cp": 1931,
+      "bond": 28043,
+      "cp": 1937,
       "cd": 47
     },
     "securities_count": 192,
@@ -255,7 +255,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.65,
       "maturity": "2027-11-05",
-      "rating": "AA+",
+      "rating": "AAA",
       "type": "bond"
     },
     "INE377Y07698": {
@@ -343,7 +343,7 @@
       "issuer": "TATA STEEL LIMITED",
       "coupon": 7.65,
       "maturity": "2030-02-21",
-      "rating": "AAA",
+      "rating": "AA+",
       "type": "bond"
     },
     "INE033L07ID4": {
@@ -1545,7 +1545,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.9,
       "maturity": "2031-11-05",
-      "rating": "AA+",
+      "rating": "AAA",
       "type": "bond"
     },
     "INE020B08DA7": {
@@ -4815,7 +4815,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q129",
@@ -6116,7 +6116,7 @@
       "raw": "7.65% TATA STEEL LIMITED 21 FEB 2030 8.00 offer 10cr needbid",
       "confidence": 0.75,
       "isin": "INE081A08355",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q181",
@@ -6192,7 +6192,7 @@
       "raw": "7.65% TATA STEEL LIMITED 21 FEB 2030 8.00 offer 10cr needbid",
       "confidence": 0.75,
       "isin": "INE081A08355",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q184",
@@ -10855,7 +10855,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.8,
       "isin": "INE403D08231",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q372",
@@ -12210,7 +12210,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.26 11:12:31",
       "confidence": 0.75,
       "isin": "INE403D08231",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q426",
@@ -19055,7 +19055,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q696",
@@ -19393,7 +19393,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q709",
@@ -55691,7 +55691,7 @@
       "raw": "7.65 TATA STEEL 21st FEb 2030 8.00 offer 10cr  need bid",
       "confidence": 0.6,
       "isin": "INE081A08355",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2175",
@@ -61188,7 +61188,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 25crs SP",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2397",
@@ -61238,7 +61238,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 25crs SP",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2399",
@@ -61486,7 +61486,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 5/25crs SP 13:09:53",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2409",
@@ -61586,7 +61586,7 @@
       "raw": "8.65% Bharti Telecom (MD 05/11/2027) 8.10offer 50crs",
       "confidence": 0.6,
       "isin": "INE403D08231",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2413",
