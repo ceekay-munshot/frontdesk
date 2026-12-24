@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:09:27+05:30",
+  "generated_at": "2026-12-24T15:01:59+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -21,37 +21,43 @@
   "quote_count": 4447,
   "model": "anthropic.claude-sonnet-5",
   "govt_benchmark": {
-    "as_of": "2026-12-23 16:59:58",
+    "as_of": "2026-12-24 15:00:15",
     "points": [
       {
         "type": "gsec",
         "name": "06.94 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.2696
+        "yield": 7.2509
       },
       {
         "type": "gsec",
         "name": "07.21 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.2159
+        "yield": 7.2208
       },
       {
-        "type": "tbill",
-        "name": "091 DTB 25032027",
-        "maturity": "2027-03-25",
-        "yield": 6.0978
+        "type": "gsec",
+        "name": "07.63 GS 2056",
+        "maturity": "2056-07-01",
+        "yield": 7.7191
       },
       {
         "type": "gsec",
         "name": "07.06 GS 2041",
         "maturity": "2041-07-01",
-        "yield": 7.402
+        "yield": 7.415
+      },
+      {
+        "type": "gsec",
+        "name": "06.57 GS 2033 17 AUG",
+        "maturity": "2033-07-01",
+        "yield": 7.2178
       },
       {
         "type": "overnight",
         "name": "TREP overnight (CCIL)",
-        "maturity": "2026-12-24",
-        "yield": 6
+        "maturity": "2026-12-25",
+        "yield": 5.98
       }
     ]
   },
