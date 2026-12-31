@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:24:41+05:30",
+  "generated_at": "2026-12-31T23:05:14+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -21,19 +21,25 @@
   "quote_count": 4447,
   "model": "anthropic.claude-sonnet-5",
   "govt_benchmark": {
-    "as_of": "2026-12-31 15:22:00",
+    "as_of": "2026-12-31 16:59:56",
     "points": [
       {
         "type": "gsec",
         "name": "06.94 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.3052
+        "yield": 7.304
       },
       {
         "type": "gsec",
         "name": "07.21 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.2714
+        "yield": 7.2606
+      },
+      {
+        "type": "gsec",
+        "name": "07.06 GS 2041",
+        "maturity": "2041-07-01",
+        "yield": 7.4681
       },
       {
         "type": "tbill",
@@ -42,43 +48,31 @@
         "yield": 6.09
       },
       {
-        "type": "gsec",
-        "name": "07.06 GS 2041",
-        "maturity": "2041-07-01",
-        "yield": 7.4768
-      },
-      {
-        "type": "tbill",
-        "name": "182 DTB 01072027",
-        "maturity": "2027-07-01",
-        "yield": 6.55
-      },
-      {
         "type": "overnight",
         "name": "TREP overnight (CCIL)",
         "maturity": "2027-01-01",
-        "yield": 6.22
+        "yield": 6.23
       }
     ]
   },
   "reference": {
     "source": "NSDL",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "sources": {
-      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_29.12.2026.xls",
-      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_29-12-2026.xls",
+      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_30.12.2026.xls",
+      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_30-12-2026.xls",
       "cd": "https://nsdl.com/nsdl/2026-12/Cd%20%28Including%20Redeemed%29%20-24.12.2026.xlsx"
     },
     "counts": {
-      "bond": 28151,
-      "cp": 1898,
-      "cd": 421
+      "bond": 28148,
+      "cp": 1900,
+      "cd": 420
     },
-    "securities_count": 191,
+    "securities_count": 190,
     "matched": {
-      "confirmed": 858,
+      "confirmed": 850,
       "shortlisted": 42,
-      "rated": 905
+      "rated": 897
     }
   },
   "securities": {
@@ -255,7 +249,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.65,
       "maturity": "2027-11-05",
-      "rating": "AAA",
+      "rating": "AA+",
       "type": "bond"
     },
     "INE377Y07698": {
@@ -343,7 +337,7 @@
       "issuer": "TATA STEEL LIMITED",
       "coupon": 7.65,
       "maturity": "2030-02-21",
-      "rating": "AAA",
+      "rating": "AA+",
       "type": "bond"
     },
     "INE033L07ID4": {
@@ -359,14 +353,6 @@
       "issuer": "NATIONAL BANK FOR FINANCING INFRASTRUCTURE AND DEVELOPMENT",
       "coupon": 7.65,
       "maturity": "2038-12-22",
-      "rating": "AAA",
-      "type": "bond"
-    },
-    "INE261F08ED0": {
-      "name": "7.83% UNSECURED RATED LISTED REDEEMABLE NON CONVERTIBLE BOND. SERIES 24C DATE OF MATURITY 30/12/2026.",
-      "issuer": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT",
-      "coupon": 7.83,
-      "maturity": "2026-12-30",
       "rating": "AAA",
       "type": "bond"
     },
@@ -1545,7 +1531,7 @@
       "issuer": "BHARTI TELECOM LIMITED",
       "coupon": 8.9,
       "maturity": "2031-11-05",
-      "rating": "AA+",
+      "rating": "AAA",
       "type": "bond"
     },
     "INE020B08DA7": {
@@ -4807,7 +4793,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q129",
@@ -6108,7 +6094,7 @@
       "raw": "7.65% TATA STEEL LIMITED 21 FEB 2030 8.00 offer 10cr needbid",
       "confidence": 0.75,
       "isin": "INE081A08355",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q181",
@@ -6184,7 +6170,7 @@
       "raw": "7.65% TATA STEEL LIMITED 21 FEB 2030 8.00 offer 10cr needbid",
       "confidence": 0.75,
       "isin": "INE081A08355",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q184",
@@ -7300,9 +7286,7 @@
       "flags": [],
       "raw": "783 nabard 30th dec 2026 35 offer 50crs 10:15:00",
       "confidence": 0.6,
-      "handle_fixed": true,
-      "isin": "INE261F08ED0",
-      "rating": "AAA"
+      "handle_fixed": true
     },
     {
       "id": "q230",
@@ -7376,9 +7360,7 @@
       "flags": [],
       "raw": "783 nabard 30th dec 2026 35 offer 50crs 10:15:14",
       "confidence": 0.6,
-      "handle_fixed": true,
-      "isin": "INE261F08ED0",
-      "rating": "AAA"
+      "handle_fixed": true
     },
     {
       "id": "q233",
@@ -7402,9 +7384,7 @@
       "flags": [],
       "raw": "7.83 nabard 30th dec 2026 35 offer 75 crs 10:16:31",
       "confidence": 0.6,
-      "handle_fixed": true,
-      "isin": "INE261F08ED0",
-      "rating": "AAA"
+      "handle_fixed": true
     },
     {
       "id": "q234",
@@ -10847,7 +10827,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.20",
       "confidence": 0.8,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q372",
@@ -10920,9 +10900,7 @@
       "flags": [],
       "raw": "783 nabard 30th dec 2026 45/49 100crs",
       "confidence": 0.75,
-      "handle_fixed": true,
-      "isin": "INE261F08ED0",
-      "rating": "AAA"
+      "handle_fixed": true
     },
     {
       "id": "q375",
@@ -10992,9 +10970,7 @@
       "flags": [],
       "raw": "783 nabard 30th dec 2026 45/50** 100crs",
       "confidence": 0.75,
-      "handle_fixed": true,
-      "isin": "INE261F08ED0",
-      "rating": "AAA"
+      "handle_fixed": true
     },
     {
       "id": "q378",
@@ -12202,7 +12178,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs can sell at 8.26 11:12:31",
       "confidence": 0.75,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q426",
@@ -13197,9 +13173,7 @@
       "flags": [],
       "raw": "783 nabard dec 2026 100cr 45/50",
       "confidence": 0.6,
-      "handle_fixed": true,
-      "isin": "INE261F08ED0",
-      "rating": "AAA"
+      "handle_fixed": true
     },
     {
       "id": "q466",
@@ -15269,9 +15243,7 @@
       "flags": [],
       "raw": "783 nabard dec 2026 48 choice 125crs t+1/t+0",
       "confidence": 0.5,
-      "handle_fixed": true,
-      "isin": "INE261F08ED0",
-      "rating": "AAA"
+      "handle_fixed": true
     },
     {
       "id": "q548",
@@ -19047,7 +19019,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q696",
@@ -19385,7 +19357,7 @@
       "raw": "08.65% BHARTI TELECOM Series XIX (05NOV2027) - 5crs - can sell at 8.30",
       "confidence": 0.7,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q709",
@@ -55683,7 +55655,7 @@
       "raw": "7.65 TATA STEEL 21st FEb 2030 8.00 offer 10cr  need bid",
       "confidence": 0.6,
       "isin": "INE081A08355",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2175",
@@ -61180,7 +61152,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 25crs SP",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2397",
@@ -61230,7 +61202,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 25crs SP",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2399",
@@ -61478,7 +61450,7 @@
       "raw": "8.90 Bharti Tele 2031 38/55 5/25crs SP 13:09:53",
       "confidence": 0.6,
       "isin": "INE403D08249",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2409",
@@ -61578,7 +61550,7 @@
       "raw": "8.65% Bharti Telecom (MD 05/11/2027) 8.10offer 50crs",
       "confidence": 0.6,
       "isin": "INE403D08231",
-      "rating": "AAA"
+      "rating": "AA+"
     },
     {
       "id": "q2413",
@@ -66689,9 +66661,7 @@
         "cbc"
       ],
       "raw": "7.83% NABARD NCD  RED 30-12-2026 - 6.35 offer 25 crs cbc 15:58:52",
-      "confidence": 0.7,
-      "isin": "INE261F08ED0",
-      "rating": "AAA"
+      "confidence": 0.7
     },
     {
       "id": "q2620",
