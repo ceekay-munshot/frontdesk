@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:50:49+05:30",
+  "generated_at": "2027-01-01T23:52:04+05:30",
   "source": "https://docs.google.com/document/d/1lP5iRILpBEy2JICTTgDYlDrHeiPkW7PM61-sejxAxkY/export?format=txt",
   "source_hash": "89aa2e3da84962a534e5295c66f2d6a01c617c67e213637dc86df3765768e40a",
   "trading_day": "2026-10-06",
@@ -21,37 +21,37 @@
   "quote_count": 4447,
   "model": "anthropic.claude-sonnet-5",
   "govt_benchmark": {
-    "as_of": "2027-01-01 15:48:35",
+    "as_of": "2027-01-01 16:59:58",
     "points": [
       {
         "type": "gsec",
         "name": "06.94 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.3372
+        "yield": 7.3418
       },
       {
         "type": "gsec",
         "name": "07.06 GS 2041",
         "maturity": "2041-07-01",
-        "yield": 7.4928
+        "yield": 7.4899
       },
       {
         "type": "gsec",
         "name": "07.43 GS 2076",
         "maturity": "2076-07-01",
-        "yield": 7.899
+        "yield": 7.8802
       },
       {
         "type": "gsec",
         "name": "06.53 GS 2031",
         "maturity": "2031-07-01",
-        "yield": 7.2173
+        "yield": 7.2225
       },
       {
         "type": "gsec",
         "name": "07.21 GS 2036",
         "maturity": "2036-07-01",
-        "yield": 7.29
+        "yield": 7.2892
       },
       {
         "type": "overnight",
@@ -63,15 +63,15 @@
   },
   "reference": {
     "source": "NSDL",
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "sources": {
-      "debt": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_30.12.2026.xls",
-      "cp": "https://nsdl.com/nsdl/2026-12/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_30-12-2026.xls",
+      "debt": "https://nsdl.com/nsdl/2027-01/Download_the_entire_list_of_Debt_Instruments_%28including_Redeemed%29_as_on_31.12.2026.xls",
+      "cp": "https://nsdl.com/nsdl/2027-01/Download_the_entire_list_of_Commercial_Papers_including_Redeemed_31-12-2026.xls",
       "cd": "https://nsdl.com/nsdl/2026-12/Cd%20%28Including%20Redeemed%29%20-24.12.2026.xlsx"
     },
     "counts": {
-      "bond": 28148,
-      "cp": 1900,
+      "bond": 28102,
+      "cp": 1896,
       "cd": 420
     },
     "securities_count": 190,
@@ -343,7 +343,7 @@
       "issuer": "TATA STEEL LIMITED",
       "coupon": 7.65,
       "maturity": "2030-02-21",
-      "rating": "AA+",
+      "rating": "AAA",
       "type": "bond"
     },
     "INE033L07ID4": {
@@ -6100,7 +6100,7 @@
       "raw": "7.65% TATA STEEL LIMITED 21 FEB 2030 8.00 offer 10cr needbid",
       "confidence": 0.75,
       "isin": "INE081A08355",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q181",
@@ -6176,7 +6176,7 @@
       "raw": "7.65% TATA STEEL LIMITED 21 FEB 2030 8.00 offer 10cr needbid",
       "confidence": 0.75,
       "isin": "INE081A08355",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q184",
@@ -55661,7 +55661,7 @@
       "raw": "7.65 TATA STEEL 21st FEb 2030 8.00 offer 10cr  need bid",
       "confidence": 0.6,
       "isin": "INE081A08355",
-      "rating": "AA+"
+      "rating": "AAA"
     },
     {
       "id": "q2175",
